@@ -174,3 +174,12 @@ Hiding skins - DNK - c+h ✔] whispers: F-FINE...!!!
 11:42 AM[Hiding skins - DNK - c+h ✔] whispers: BAKA
 
 Lil twa] I ate the dev team.
+
+angel of darkness] ME? googoo gaga!
+
+[angel of darkness] BROI
+
+[❤] CURSE OF THE HAKI SAKI SAMA 洪图扬小厚头龙 水牛 水牛汤
+
+[🌊/Corrin dragon form.] Pineapple hair shaking in his boots
+
