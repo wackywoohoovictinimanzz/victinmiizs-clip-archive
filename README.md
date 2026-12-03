@@ -183,3 +183,8 @@ angel of darkness] ME? googoo gaga!
 
 [🌊/Corrin dragon form.] Pineapple hair shaking in his boots
 
+🍎 。 apple , smp .] thinks: beidu you better act good today.. GRR 。。。。。。。。。。。。。。。
+
+WhyAreYouTorturingMeLikeThis.] whispers: ──⚜᭪ . Poopoo nugget
+
+-i /Scar/Rooted Negative] Leopold Scottish JohnFKennedy?
