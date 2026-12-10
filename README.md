@@ -188,3 +188,14 @@ angel of darkness] ME? googoo gaga!
 WhyAreYouTorturingMeLikeThis.] whispers: ──⚜᭪ . Poopoo nugget
 
 -i /Scar/Rooted Negative] Leopold Scottish JohnFKennedy?
+
+Zack bluelock] rins finger through teeth
+
+[F/O RMK /c+h & int freely\] thinks: Bro I used to take pieces off of my wall and eat them when I was younger
+
+Tr] Why are yall standing outside like homeless people
+
+Bwuu bwa bwaa (dnc😡dnk)] If I had the ability to skin people alive and pour salt on them
+11:30 AM[Bwuu bwa bwaa (dnc😡dnk)] I would use it
+
+woke matpat] u look like slenderman if he had a fat face
